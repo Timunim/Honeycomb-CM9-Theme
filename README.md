@@ -1,4 +1,4 @@
-HoneycombCM9
+# HoneycombCM9
 
 Honeycomb-inspired theme for the CyanogenMod 9.1 Theme Chooser, developed from the Achromatic theme.
 
@@ -75,3 +75,17 @@ and passwords outside the repository.
 
 Install `bin/HoneycombCM9-release.apk` on your CM9.1 device or VM and apply
 HoneycombCM9 in Theme Chooser.
+
+## Optional test environment
+
+You can test the theme on an Android phone using
+[AEmulator Plus](https://github.com/somerandomusernam2/AEmulator-Plus) with a
+CM9.1 guest. The main test setup for this project used a tablet layout at
+1280 × 800 and 160 dpi (`mdpi`).
+
+1. Start your CM9.1 guest and transfer the signed theme APK into it.
+2. Install the APK inside the guest and apply HoneycombCM9 in Theme Chooser.
+3. Check the tablet navigation bar, the clock and notification panel, and
+   Settings in landscape.
+
+When reporting a visual issue, include the guest ROM, resolution, and density.
