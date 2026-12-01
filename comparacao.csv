@@ -1,0 +1,375 @@
+nome;honeycomb;ics
+alert_bar_background_normal;drawable-mdpi=17x25;drawable-mdpi=17x25
+alert_bar_background_pressed;drawable-mdpi=17x25;drawable-mdpi=17x25
+app_icon;drawable-xlarge-mdpi=42x42;
+battery_low_battery;drawable-mdpi=125x90;drawable-mdpi=155x59
+bg_scrim_notification;drawable-nodpi=300x300;
+btn_default_small_normal;drawable-mdpi=20x36;drawable-mdpi=20x36
+btn_default_small_normal_disable;drawable-mdpi=20x36;drawable-mdpi=20x36
+btn_default_small_normal_disable_focused;drawable-mdpi=20x36;drawable-mdpi=20x36
+btn_default_small_pressed;drawable-mdpi=20x36;drawable-mdpi=20x36
+btn_default_small_selected;drawable-mdpi=20x36;drawable-mdpi=20x36
+compat_mode_help_bg;;drawable-nodpi=512x511
+compat_mode_help_diagram;;drawable-mdpi=336x194
+compat_mode_help_divider_bottom;;drawable-mdpi=314x30
+compat_mode_help_divider_top;;drawable-mdpi=2x2
+compat_mode_help_icon;;drawable-mdpi=48x48
+hd_off;;drawable-mdpi=88x88
+hd_on;;drawable-mdpi=88x88
+ic_launcher_settings;drawable-mdpi=48x48;drawable-mdpi=48x48
+ic_notification_dnd;;drawable-mdpi=24x24
+ic_notification_open;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_notification_overlay;drawable-mdpi=13x15;drawable-mdpi=13x15
+ic_notify_clear_normal;;drawable-mdpi=32x32
+ic_notify_clear_pressed;;drawable-mdpi=32x32
+ic_notify_quicksettings_normal;;drawable-mdpi=32x32
+ic_notify_quicksettings_pressed;;drawable-mdpi=32x32
+ic_sysbar_add;;drawable-mdpi=80x48
+ic_sysbar_add_land;;drawable-mdpi=48x80
+ic_sysbar_add_side;;drawable-mdpi=47x48
+ic_sysbar_airplane_on;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_sysbar_back;;drawable-mdpi=80x48
+ic_sysbar_back_default;drawable-mdpi=80x48;
+ic_sysbar_back_ime_default;drawable-mdpi=80x48;drawable-mdpi=80x48
+ic_sysbar_back_ime_pressed;drawable-mdpi=80x48;drawable-mdpi=80x48
+ic_sysbar_back_land;;drawable-mdpi=48x80
+ic_sysbar_back_pressed;drawable-mdpi=80x48;
+ic_sysbar_back_side;;drawable-mdpi=47x48
+ic_sysbar_brightness;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_sysbar_gps_on;drawable-mdpi=48x48;
+ic_sysbar_highlight;;drawable-mdpi=119x65
+ic_sysbar_highlight_land;;drawable-mdpi=65x119
+ic_sysbar_home;;drawable-mdpi=80x48
+ic_sysbar_home_default;drawable-mdpi=80x48;
+ic_sysbar_home_land;;drawable-mdpi=48x80
+ic_sysbar_home_pressed;drawable-mdpi=80x48;
+ic_sysbar_ime_default;drawable-mdpi=28x28;drawable-mdpi=48x48 drawable-sw600dp-mdpi=28x28
+ic_sysbar_ime_pressed;drawable-mdpi=28x28;drawable-sw600dp-mdpi=28x28
+ic_sysbar_lights_out_dot_large;drawable-mdpi=70x48;drawable-mdpi=70x48
+ic_sysbar_lights_out_dot_small;drawable-mdpi=70x48;drawable-mdpi=70x48
+ic_sysbar_menu;;drawable-mdpi=47x48
+ic_sysbar_menu_big;;drawable-mdpi=80x48
+ic_sysbar_menu_big_land;;drawable-mdpi=48x80
+ic_sysbar_menu_default;drawable-mdpi=80x48;
+ic_sysbar_menu_land;;drawable-mdpi=47x48
+ic_sysbar_menu_pressed;drawable-mdpi=80x48;
+ic_sysbar_quicksettings;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_sysbar_recent;;drawable-mdpi=80x48
+ic_sysbar_recent_default;drawable-mdpi=80x48;
+ic_sysbar_recent_land;;drawable-mdpi=48x80
+ic_sysbar_recent_pressed;drawable-mdpi=80x48;
+ic_sysbar_recent_side;;drawable-mdpi=47x48
+ic_sysbar_rotate_on;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_sysbar_search;;drawable-mdpi=80x48
+ic_sysbar_search_land;;drawable-mdpi=48x80
+ic_sysbar_search_side;;drawable-mdpi=47x48
+ic_sysbar_shadow;drawable-mdpi=64x48;
+ic_sysbar_sound_on;drawable-mdpi=32x32;
+ic_sysbar_wifi_on;drawable-mdpi=32x32;drawable-mdpi=32x32
+ic_sysbar_zoom_default;;drawable-sw600dp-mdpi=28x28
+ic_sysbar_zoom_pressed;;drawable-sw600dp-mdpi=28x28
+notify_glow_back;drawable-nodpi=596x586;
+notify_item_glow_bottom;drawable-nodpi=435x59;drawable-nodpi=435x59
+notify_item_glow_left;drawable-nodpi=4x19;
+notify_item_glow_top;drawable-nodpi=435x3;
+notify_panel_bg;drawable-mdpi=16x16 drawable-nodpi=4x4;
+notify_panel_bg_protect;drawable-mdpi=512x32;
+notify_panel_clock_bg;drawable-mdpi=471x465;
+notify_panel_clock_bg_normal;;drawable-sw600dp-mdpi=80x96
+notify_panel_clock_bg_pressed;;drawable-sw600dp-mdpi=80x96
+notify_panel_notify_bg;drawable-mdpi=447x61;drawable-sw600dp-mdpi=80x96
+nyandroid00;;drawable-nodpi=320x320
+nyandroid01;;drawable-nodpi=320x320
+nyandroid02;;drawable-nodpi=320x320
+nyandroid03;;drawable-nodpi=320x320
+nyandroid04;;drawable-nodpi=320x320
+nyandroid05;;drawable-nodpi=320x320
+nyandroid06;;drawable-nodpi=320x320
+nyandroid07;;drawable-nodpi=320x320
+nyandroid08;;drawable-nodpi=320x320
+nyandroid09;;drawable-nodpi=320x320
+nyandroid10;;drawable-nodpi=320x320
+nyandroid11;;drawable-nodpi=320x320
+panel_notification;drawable-mdpi=434x163 drawable-nodpi=64x64;
+pocket_drag_pattern;;drawable-mdpi=5x48
+recent_overlay;drawable-mdpi=512x512;
+recent_rez_border;drawable-mdpi=512x512;
+recents_bg_protect_tile;drawable-xlarge-mdpi=512x32;drawable-sw600dp-mdpi=512x32
+recents_blue_glow;drawable-xlarge-mdpi=250x156;drawable-mdpi=83x52 drawable-sw600dp-mdpi=250x156
+recents_callout_line;drawable-xlarge-mdpi=94x1;
+recents_thumbnail_bg;drawable-xlarge-mdpi=256x156;drawable-mdpi=14x14
+recents_thumbnail_bg_dragging;;drawable-mdpi=14x14
+recents_thumbnail_bg_normal;;drawable-mdpi=14x14
+recents_thumbnail_bg_press;;drawable-mdpi=14x14
+screenshot_panel;;drawable-mdpi=30x32
+scrubber_control_disabled_holo;drawable-mdpi=47x47;
+scrubber_control_holo;drawable-mdpi=47x47;
+scrubber_track_holo_dark;drawable-mdpi=12x11;
+shade_handlebar;drawable-mdpi=61x30;
+shade_header_background;drawable-mdpi=3x50;
+star0;;drawable-nodpi=70x70
+star1;;drawable-nodpi=70x70
+star2;;drawable-nodpi=70x70
+star3;;drawable-nodpi=70x70
+star4;;drawable-nodpi=70x70
+star5;;drawable-nodpi=70x70
+stat_2g3g_off;;drawable-mdpi=32x32
+stat_2g3g_on;;drawable-mdpi=32x32
+stat_3g_on;;drawable-mdpi=32x32
+stat_airplane_off;;drawable-mdpi=32x32
+stat_airplane_on;;drawable-mdpi=32x32
+stat_bgoff;;drawable-mdpi=4x11
+stat_bgon;;drawable-mdpi=4x11
+stat_bgon_custom;;drawable-mdpi=4x8
+stat_bluetooth_off;;drawable-mdpi=32x32
+stat_bluetooth_on;;drawable-mdpi=32x32
+stat_brightness_auto;;drawable-mdpi=32x32
+stat_brightness_mid;;drawable-mdpi=32x32
+stat_brightness_off;;drawable-mdpi=32x32
+stat_brightness_on;;drawable-mdpi=32x32
+stat_data_off;;drawable-mdpi=32x32
+stat_data_on;;drawable-mdpi=32x32
+stat_flashlight_off;;drawable-mdpi=32x32
+stat_flashlight_on;;drawable-mdpi=32x32
+stat_gps_off;;drawable-mdpi=32x32
+stat_gps_on;;drawable-mdpi=32x32
+stat_inner_focus;;drawable-mdpi=4x48
+stat_inner_press;;drawable-mdpi=4x48
+stat_lock_screen_off;;drawable-mdpi=32x32
+stat_lock_screen_on;;drawable-mdpi=32x32
+stat_lte_off;;drawable-mdpi=32x32
+stat_lte_on;;drawable-mdpi=32x32
+stat_media_next;;drawable-mdpi=36x36
+stat_media_pause;;drawable-mdpi=36x36
+stat_media_play;;drawable-mdpi=36x36
+stat_media_previous;;drawable-mdpi=36x36
+stat_notify_alarm;drawable-mdpi=23x21;
+stat_notify_image;;drawable-mdpi=24x24
+stat_notify_image_error;;drawable-mdpi=24x24
+stat_notify_more;drawable-mdpi=23x19;drawable-mdpi=24x24
+stat_orientation_off;;drawable-mdpi=32x32
+stat_orientation_on;;drawable-mdpi=32x32
+stat_ring_off;;drawable-mdpi=32x32
+stat_ring_on;;drawable-mdpi=32x32
+stat_ring_vibrate_on;;drawable-mdpi=32x32
+stat_screen_timeout_off;;drawable-mdpi=32x32
+stat_screen_timeout_on;;drawable-mdpi=32x32
+stat_silent;;drawable-mdpi=32x32
+stat_sleep;;drawable-mdpi=32x32
+stat_sync_off;;drawable-mdpi=32x32
+stat_sync_on;;drawable-mdpi=32x32
+stat_sys_alarm;;drawable-mdpi=18x18 drawable-sw600dp-mdpi=24x24
+stat_sys_battery_0;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_100;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_15;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_28;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_43;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_57;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_71;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_85;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim0;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim100;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim15;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim28;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim43;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim57;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim71;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_anim85;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_battery_charge_min_anim0;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim100;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim15;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim28;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim43;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim57;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim71;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_charge_min_anim85;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_0;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_100;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_15;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_28;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_43;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_57;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_71;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_battery_min_85;;drawable-mdpi=8x18 drawable-sw600dp-mdpi=10x24
+stat_sys_data_bluetooth;drawable-mdpi=16x32;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_data_bluetooth_connected;drawable-mdpi=16x32;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_data_connected_1x;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_connected_3g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_connected_4g;drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_connected_e;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=25x24
+stat_sys_data_connected_g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_connected_h;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_connected_in_1x;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_in_3g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_in_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_in_e;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_in_g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_in_h;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_1x;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_3g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_e;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_inandout_h;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_1x;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_3g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_e;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_out_h;drawable-xlarge-mdpi=24x32;
+stat_sys_data_connected_roam;drawable-xlarge-mdpi=14x32;drawable-mdpi=11x18 drawable-sw600dp-mdpi=14x24
+stat_sys_data_fully_connected_1x;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_fully_connected_3g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_fully_connected_4g;drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_fully_connected_e;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=25x24
+stat_sys_data_fully_connected_g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_fully_connected_h;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_data_fully_in_1x;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_in_3g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_in_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_in_e;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_in_g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_in_h;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_1x;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_3g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_e;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_inandout_h;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_1x;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_3g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_4g;drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_e;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_g;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_fully_out_h;drawable-mdpi=13x25 drawable-xlarge-mdpi=24x32;
+stat_sys_data_in_1x;drawable-mdpi=13x25;
+stat_sys_data_in_3g;drawable-mdpi=13x25;
+stat_sys_data_in_e;drawable-mdpi=13x25;
+stat_sys_data_in_g;drawable-mdpi=13x25;
+stat_sys_data_in_h;drawable-mdpi=13x25;
+stat_sys_data_inandout_1x;drawable-mdpi=13x25;
+stat_sys_data_inandout_3g;drawable-mdpi=13x25;
+stat_sys_data_inandout_e;drawable-mdpi=13x25;
+stat_sys_data_inandout_g;drawable-mdpi=13x25;
+stat_sys_data_inandout_h;drawable-mdpi=13x25;
+stat_sys_data_out_1x;drawable-mdpi=13x25;
+stat_sys_data_out_3g;drawable-mdpi=13x25;
+stat_sys_data_out_e;drawable-mdpi=13x25;
+stat_sys_data_out_g;drawable-mdpi=13x25;
+stat_sys_data_out_h;drawable-mdpi=13x25;
+stat_sys_data_wimax_signal_0;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_0_fully;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_1;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_1_fully;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_2;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_2_fully;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_3;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_3_fully;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_disconnected;;drawable-mdpi=25x25
+stat_sys_data_wimax_signal_idle;;drawable-mdpi=25x25
+stat_sys_gps_acquiring;drawable-mdpi=24x24;drawable-mdpi=24x24
+stat_sys_kb_battery_0;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_100;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_15;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_28;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_43;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_57;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_71;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_85;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim0;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim100;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim15;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim28;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim43;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim57;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim71;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_charge_anim85;;drawable-sw600dp-mdpi=26x24
+stat_sys_kb_battery_unknown;;drawable-sw600dp-mdpi=26x24
+stat_sys_no_sim;drawable-mdpi=10x25;drawable-mdpi=12x18
+stat_sys_r_signal_0;drawable-mdpi=19x25;
+stat_sys_r_signal_0_fully;drawable-mdpi=19x25;
+stat_sys_r_signal_1;drawable-mdpi=19x25;
+stat_sys_r_signal_1_fully;drawable-mdpi=19x25;
+stat_sys_r_signal_2;drawable-mdpi=19x25;
+stat_sys_r_signal_2_fully;drawable-mdpi=19x25;
+stat_sys_r_signal_3;drawable-mdpi=19x25;
+stat_sys_r_signal_3_fully;drawable-mdpi=19x25;
+stat_sys_r_signal_4;drawable-mdpi=19x25;
+stat_sys_r_signal_4_fully;drawable-mdpi=19x25;
+stat_sys_ringer_silent;drawable-mdpi=16x25;drawable-mdpi=20x18
+stat_sys_ringer_vibrate;drawable-mdpi=17x25;drawable-mdpi=18x18
+stat_sys_roaming_cdma_0;drawable-mdpi=18x24;drawable-mdpi=19x25
+stat_sys_roaming_cdma_flash_anim0;drawable-mdpi=18x24;drawable-mdpi=18x24
+stat_sys_roaming_cdma_flash_anim1;drawable-mdpi=18x24;drawable-mdpi=19x25
+stat_sys_signal_0;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_0_fully;drawable-mdpi=16x21;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_1;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_1_flowing;drawable-mdpi=24x32;
+stat_sys_signal_1_fully;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_1_fully_flowing;drawable-mdpi=24x32;
+stat_sys_signal_1x;drawable-mdpi=24x32;
+stat_sys_signal_2;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_2_flowing;drawable-mdpi=24x32;
+stat_sys_signal_2_fully;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_2_fully_flowing;drawable-mdpi=24x32;
+stat_sys_signal_3;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_3_flowing;drawable-mdpi=24x32;
+stat_sys_signal_3_fully;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_3_fully_flowing;drawable-mdpi=24x32;
+stat_sys_signal_3g;drawable-mdpi=24x32;
+stat_sys_signal_4;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_4_flowing;drawable-mdpi=24x32;
+stat_sys_signal_4_fully;drawable-mdpi=24x32;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_4_fully_flowing;drawable-mdpi=24x32;
+stat_sys_signal_edge;drawable-mdpi=24x32;
+stat_sys_signal_flightmode;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_gprs;drawable-mdpi=24x32;
+stat_sys_signal_hsdpa;drawable-mdpi=24x32;
+stat_sys_signal_in;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_inout;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_min;;drawable-mdpi=12x18 drawable-sw600dp-mdpi=16x24
+stat_sys_signal_null;drawable-mdpi=19x25;drawable-mdpi=19x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_out;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_signal_roam;drawable-mdpi=24x32;
+stat_sys_sync;;drawable-mdpi=18x18
+stat_sys_sync_error;;drawable-mdpi=18x18
+stat_sys_tty_mode;drawable-mdpi=24x16;drawable-mdpi=24x16
+stat_sys_wifi_in;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_inout;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_out;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_0;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_1;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_1_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_1_fully;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_1_fully_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_2;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_2_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_2_fully;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_2_fully_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_3;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_3_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_3_fully;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_3_fully_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_4;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_4_flowing;drawable-mdpi=24x32;
+stat_sys_wifi_signal_4_fully;drawable-mdpi=24x32;drawable-mdpi=20x18 drawable-sw600dp-mdpi=26x24
+stat_sys_wifi_signal_4_fully_flowing;drawable-mdpi=24x32;
+stat_vibrate_off;;drawable-mdpi=32x32
+stat_vibrate_on;;drawable-mdpi=32x32
+stat_wifi_ap_off;;drawable-mdpi=32x32
+stat_wifi_ap_on;;drawable-mdpi=32x32
+stat_wifi_off;;drawable-mdpi=32x32
+stat_wifi_on;;drawable-mdpi=32x32
+stat_wimax_off;;drawable-mdpi=32x32
+stat_wimax_on;;drawable-mdpi=32x32
+status_bar_background;drawable-mdpi=17x25;
+status_bar_bg_tile;;drawable-mdpi=15x15
+status_bar_close_on;;drawable-mdpi=64x32
+status_bar_expand_default;drawable-mdpi=48x48;drawable-mdpi=48x48
+status_bar_expand_pressed;drawable-mdpi=48x48;drawable-mdpi=48x48
+status_bar_hr;;drawable-mdpi=3x3
+status_bar_ticker_tile;drawable-mdpi=64x64;
+status_bar_veto_normal;drawable-mdpi=13x38;
+status_bar_veto_pressed;drawable-mdpi=13x38;
+title_bar_portrait;drawable-mdpi=17x25;
+title_bar_shadow;drawable-mdpi=20x6;drawable-mdpi=10x32

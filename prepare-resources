@@ -1,0 +1,7 @@
+#!/bin/sh
+if [ "$1" = "clean" ]; then
+  rm -rf res-final/
+else
+  rm -rf res-final/
+  rsync -a res/ res-final/
+fi

@@ -1,0 +1,59 @@
+import re, struct, zipfile, os, shutil, collections
+HC_APK  = os.path.expanduser('~/Documentos/hc-ref/app/SystemUI.apk')
+ICS_APK = os.path.expanduser('~/Documentos/cm9-ref/SystemUI.apk')
+HC_RES  = os.path.expanduser('~/Documentos/hc-ref/hc-systemui/res')
+PREFIX, DEST = 'com_android_systemui_', 'drawable-sw600dp-mdpi'
+
+HC_ORDER = [
+    'drawable-xlarge-mdpi',
+    'drawable-mdpi',
+    'drawable-nodpi'
+]
+
+ICS_OK = [
+    'drawable-sw600dp-mdpi',
+    'drawable-mdpi',
+    'drawable-nodpi'
+]
+
+def indice(p):
+    z = zipfile.ZipFile(p); d = collections.defaultdict(dict)
+    for n in z.namelist():
+        m = re.match(r'res/(drawable[^/]*)/([^/]+?)(\.9)?\.png$', n)
+        if m:
+            w, h = struct.unpack('>II', z.read(n)[16:24])
+            d[m.group(2)][m.group(1)] = (w, h, bool(m.group(3)))
+    return d
+
+hc, ics = indice(HC_APK), indice(ICS_APK)
+xml_path = 'res/xml/com_android_systemui.xml'
+xml = open(xml_path).read()
+os.makedirs(f'res/{DEST}', exist_ok=True)
+ok, dif, novos = [], [], []
+for nome, var in hc.items():
+    alvo = MAP.get(nome, nome)
+    if alvo not in ics: continue
+    pasta = next((p for p in HC_ORDER if p in var), None)
+    if not pasta: continue
+    w, h, nove = var[pasta]
+    tam = {p: (x, y) for p, (x, y, n) in ics[alvo].items() if p in ICS_OK}
+    nove_ics = any(
+    n for p, (_, _, n) in ics[alvo].items()
+    if p in ICS_OK
+)
+    if (w, h) not in tam.values() or nove != nove_ics:
+        dif.append(f'{nome} -> {alvo}: HC {w}x{h} | ICS {tam}'); continue
+    ext = '.9.png' if nove else '.png'
+    src = os.path.join(HC_RES, pasta, nome + ext)
+    if not os.path.exists(src):
+        print('nao achei (apktool?):', src); continue
+    shutil.copy(src, f'res/{DEST}/{PREFIX}{alvo}{ext}')
+    ok.append(alvo)
+    if f'name="drawable/{alvo}"' not in xml:
+        novos.append(alvo)
+if novos:
+    linhas = ''.join(f'    <item name="drawable/{a}">@drawable/{PREFIX}{a}</item>\n' for a in novos)
+    xml = xml.replace('</resource-redirections>', linhas + '</resource-redirections>')
+    open(xml_path, 'w').write(xml)
+open('relatorio.txt', 'w').write('\n'.join(dif))
+print('copiados:', len(ok), '| linhas novas no xml:', len(novos), '| diferentes:', len(dif))
