@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="HoneycombCM9" parent="@android:style/Theme" />
+    <style name="DialtactsTheme" parent="@android:style/Theme.Wallpaper">
+        <item name="android:windowBackground">@drawable/custom_background_dialer</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="HoneycombDialogWindowTitle" parent="@android:style/TextAppearance.Holo">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="HoneycombFloatingNoActionBar" parent="@android:style/Theme.Holo.Dialog.NoActionBar.MinWidth">
+        <item name="android:windowIsFloating">true</item>
+    </style>
+    <style name="HoneycombStatusBarClock" parent="@android:style/TextAppearance.StatusBar.Icon">
+        <item name="android:textSize">16dp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/honeycomb_status_bar_clock</item>
+    </style>
+    <color name="honeycomb_status_bar_clock">@android:color/holo_blue_light</color>
+</resources>
