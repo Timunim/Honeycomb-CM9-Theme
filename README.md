@@ -1,4 +1,5 @@
 # HoneycombCM9
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2a6db7c6-6035-496d-ac26-44e1c12e7173" />
 
 Honeycomb-inspired theme for the CyanogenMod 9.1 Theme Chooser, developed from the Achromatic theme.
 
