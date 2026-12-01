@@ -84,7 +84,7 @@ CM9.1 guest. The main test setup for this project used a tablet layout at
 1280 × 800 and 160 dpi (`mdpi`).
 
 1. Start your CM9.1 guest and transfer the signed theme APK into it.
-2. Install the APK inside the guest and apply HoneycombCM9 in Theme Chooser.
+2. Install the APK inside the guest, apply HoneycombCM9 in Theme Chooser and reboot.
 3. Check the tablet navigation bar, the clock and notification panel, and
    Settings in landscape.
 
