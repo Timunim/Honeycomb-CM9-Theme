@@ -260,7 +260,7 @@
     <item name="drawable/notification_header_bg">@drawable/com_android_systemui_notification_header_bg</item>
     <item name="drawable/notification_row_bg">@drawable/com_android_systemui_notification_row_bg</item>
     <item name="drawable/status_bar_bg">@drawable/com_android_systemui_status_bar_bg</item>
-    <item name="drawable/status_bar_background">@drawable/com_android_systemui_status_bar_background</item>
+    <item name="drawable/status_bar_background">@drawable/honeycomb_status_bar_background</item>
     <item name="drawable/status_bar_bg_tile">@drawable/com_android_systemui_status_bar_background</item>
     <item name="drawable/stat_sys_battery_charge_anim44">@drawable/stat_sys_battery_charge_anim44</item>
     <item name="drawable/stat_sys_battery_charge_anim33">@drawable/stat_sys_battery_charge_anim33</item>

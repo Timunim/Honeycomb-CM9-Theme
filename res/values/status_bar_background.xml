@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="honeycomb_status_bar_background">@drawable/com_android_systemui_statusbar_background</item>
+</resources>
